@@ -10,8 +10,4 @@ public class DataBaseAdvanceApplication {
 		SpringApplication.run(DataBaseAdvanceApplication.class, args);
 	}
 
-
-
-
-	
 }
